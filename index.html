@@ -34,8 +34,16 @@
     .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:8%;align-items:center}.about-mark{background:var(--deep);color:#f7f5ef;padding:45px;text-align:center}.about-mark strong{font:italic 54px "Cormorant Garamond",serif;display:block}.about-mark span{font-size:10px;letter-spacing:2px}
     .about-copy h2{font-size:48px}.about-copy p{font-size:14px;color:#667067}
     .contact{background:var(--deep);color:#f7f5ef;text-align:center;padding:76px 20px}.contact h2{color:#f7f5ef;font-size:50px;margin:8px 0 16px}.contact p{color:#d5ddd5;font-size:14px}.contact .primary{background:#f7f5ef;color:var(--deep);margin-top:18px}
+    .location{display:grid;grid-template-columns:.85fr 1.15fr;gap:34px;align-items:stretch;margin-top:38px;text-align:left}
+    .location-info{background:#fffdf8;border:1px solid #ebe7dd;padding:30px}
+    .location-info h3{font-size:30px;margin:8px 0 14px}
+    .location-info p{font-size:14px;color:#687168;margin:8px 0}
+    .map-frame{width:100%;min-height:330px;border:0;display:block}
+    .map-link{display:inline-block;margin-top:16px;color:var(--deep);font-size:12px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+    .whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:20;background:#25D366;color:#fff;border-radius:999px;padding:13px 18px;font-size:13px;font-weight:700;box-shadow:0 5px 18px #0002}
+    .whatsapp-float:hover{filter:brightness(.95)}
     footer{padding:25px 0;color:#788078;font-size:11px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    @media(max-width:760px){.links{display:none}.menu{display:block;font-size:12px}.hero{grid-template-columns:1fr;padding:55px 0 60px}.photo,.photo img{min-height:390px}.cards{grid-template-columns:1fr}.about{grid-template-columns:1fr}.section{padding:60px 0}.about-mark{max-width:360px;margin:auto}}
+    @media(max-width:760px){.links{display:none}.menu{display:block;font-size:12px}.hero{grid-template-columns:1fr;padding:55px 0 60px}.photo,.photo img{min-height:390px}.cards{grid-template-columns:1fr}.about{grid-template-columns:1fr}.location{grid-template-columns:1fr}.map-frame{min-height:280px}.section{padding:60px 0}.about-mark{max-width:360px;margin:auto}.whatsapp-float{right:14px;bottom:14px}}
   </style>
 </head>
 <body>
@@ -69,8 +77,23 @@
     <div class="about-mark"><strong>KG</strong><span>ODONTOLOGÍA KELLY GALVIS</span></div>
     <div class="about-copy"><div class="eyebrow">Atención personalizada</div><h2>Tu sonrisa merece cuidado.</h2><p>Cada sonrisa tiene una historia y necesidades particulares. El primer paso es una valoración para conversar sobre tus expectativas y conocer las alternativas adecuadas para ti.</p><a class="btn primary" href="https://wa.me/573204665882?text=Hola%2C%20quisiera%20solicitar%20informaci%C3%B3n." target="_blank" rel="noopener">HABLEMOS POR WHATSAPP</a></div>
   </div></section>
+  <section class="section" id="ubicacion"><div class="wrap center">
+    <div class="eyebrow">Estamos en Bogotá</div><h2>Visítanos</h2>
+    <p class="intro">Te esperamos en nuestro consultorio. Escríbenos para consultar disponibilidad y coordinar tu atención.</p>
+    <div class="location">
+      <div class="location-info">
+        <div class="eyebrow">Ubicación actual</div>
+        <h3>Odontología Kelly Galvis</h3>
+        <p><strong>Dirección:</strong> Carrera 78 #1-03, barrio Techo, Kennedy, Bogotá, Colombia.</p>
+        <p><strong>Contacto:</strong> +57 320 466 5882</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Carrera%2078%20%231-03%2C%20Techo%2C%20Kennedy%2C%20Bogot%C3%A1%2C%20Colombia" target="_blank" rel="noopener">CÓMO LLEGAR EN GOOGLE MAPS ↗</a>
+      </div>
+      <iframe class="map-frame" title="Mapa de ubicación de Odontología Kelly Galvis" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Carrera%2078%20%231-03%2C%20Techo%2C%20Kennedy%2C%20Bogot%C3%A1%2C%20Colombia&output=embed"></iframe>
+    </div>
+  </div></section>
   <section class="contact" id="contacto"><div class="eyebrow" style="color:#c9d5c9">Estamos para escucharte</div><h2>Comienza por una conversación.</h2><p>Escríbenos por WhatsApp para recibir información y consultar disponibilidad.</p><a class="btn primary" href="https://wa.me/573204665882?text=Hola%2C%20quisiera%20informaci%C3%B3n%20para%20una%20consulta." target="_blank" rel="noopener">ESCRIBIR A WHATSAPP</a></section>
 </main>
+<a class="whatsapp-float" href="https://wa.me/573204665882?text=Hola%2C%20quisiera%20informaci%C3%B3n%20para%20una%20consulta." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">WhatsApp</a>
 <footer><div class="wrap foot"><span>© <span id="year"></span> Odontología Kelly Galvis</span><span>Bogotá, Colombia · Especialista en Rehabilitación Oral</span></div></footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body></html>
