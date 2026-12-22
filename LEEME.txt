@@ -1,0 +1,13 @@
+ODONTOLOGÍA KELLY GALVIS - PRIMERA VERSIÓN
+
+Para publicar en Vercel:
+1. Sube index.html a un repositorio de GitHub.
+2. En Vercel, importa ese repositorio.
+3. Framework Preset: Other.
+4. Build Command: dejar vacío.
+5. Output Directory: dejar vacío o usar "." si la interfaz lo exige.
+
+La web usa una fotografía genérica de referencia y textos iniciales.
+Antes de darla por definitiva, revisar los servicios ofrecidos, datos de contacto,
+fotografía profesional, dirección/ubicación y cualquier información clínica.
+El botón de WhatsApp está configurado con el número facilitado: +57 320 466 5882.
